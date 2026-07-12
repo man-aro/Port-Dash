@@ -7,4 +7,4 @@ statsmodels
 scipy
 numpy
 plotly
-pytickersymbols==1.14.0
+pytickersymbols<=1.17.0
